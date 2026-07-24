@@ -87,6 +87,20 @@
 
 拉丁转写和中文近似音用于辅助入门，不属于严格的 IPA 或唯一标准读法。涉及身体健康与医院的内容仅用于语言学习，不能替代医生、药师或其他专业人员的诊断与建议。
 
+## 支持与打赏
+
+如果你觉得这套教程有用，可以自愿打赏，支持后续内容整理和校对。
+
+- **BNB Smart Chain（BEP-20）或 Ethereum（ERC-20）**
+
+  `0x8D02862dE240f1E4416Cf913084d65ECF167d090`
+
+- **TRON / 波场（TRC-20）**
+
+  `TAvQgEEb76SVWEfzZdkjV4WPJKNGRFqXrZ`
+
+转账前请仔细确认所选网络与收款地址一致。不同网络不要混用，链上转账通常无法撤销。
+
 ## 反馈与贡献
 
 资料仍在持续整理和校对。如果发现问题，欢迎提交 [GitHub Issue](https://github.com/handsomevvv/burmese-learning-cn/issues)，并尽量注明：
